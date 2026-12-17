@@ -19,6 +19,7 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 // Revision: header never enters the Set, contract kept.
+// Second pass: trailing empty line and CRLF handling verified.
 mkdirSync("/output", { recursive: true });
 for (const name of readdirSync("/input")) {
   if (!name.endsWith(".in")) continue;
